@@ -1,0 +1,45 @@
+image: "/assets/animations/chests_animated.png"
+tile_width: 32
+tile_height: 32
+collision_groups: "default"
+animations {
+  id: "blue"
+  fps: 6
+  frames: 13
+  frames: 14
+  frames: 15
+  frames: 16
+}
+animations {
+  id: "gold"
+  fps: 6
+  frames: 1
+  frames: 2
+  frames: 3
+  frames: 4
+}
+animations {
+  id: "grey"
+  fps: 6
+  frames: 5
+  frames: 6
+  frames: 7
+  frames: 8
+}
+animations {
+  id: "red"
+  fps: 6
+  frames: 17
+  frames: 18
+  frames: 19
+  frames: 20
+}
+animations {
+  id: "skull"
+  fps: 6
+  frames: 9
+  frames: 10
+  frames: 11
+  frames: 12
+}
+extrude_borders: 2

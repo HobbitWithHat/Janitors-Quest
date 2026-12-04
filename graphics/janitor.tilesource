@@ -1,0 +1,50 @@
+image: "/assets/characters/janitor.png"
+tile_width: 16
+tile_height: 16
+collision_groups: "default"
+animations {
+  id: "head_center"
+  playback: PLAYBACK_NONE
+  fps: 0
+  frames: 1
+}
+animations {
+  id: "head_left"
+  playback: PLAYBACK_NONE
+  fps: 0
+  frames: 6
+}
+animations {
+  id: "head_right"
+  playback: PLAYBACK_NONE
+  fps: 0
+  frames: 4
+}
+animations {
+  id: "idle"
+  playback: PLAYBACK_NONE
+  fps: 0
+  frames: 8
+}
+animations {
+  id: "walk_left"
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 6
+  frames: 13
+  frames: 14
+}
+animations {
+  id: "walk_right"
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 6
+  frames: 11
+  frames: 12
+}
+animations {
+  id: "walk_straight"
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 6
+  frames: 9
+  frames: 10
+}
+extrude_borders: 2

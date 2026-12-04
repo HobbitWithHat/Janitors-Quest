@@ -1,0 +1,131 @@
+image: "/assets/animations/pipes_animated.png"
+tile_width: 16
+tile_height: 16
+collision_groups: "default"
+animations {
+  id: "blue_down"
+  fps: 5
+  frames: 31
+  frames: 32
+  frames: 33
+}
+animations {
+  id: "blue_flow"
+  fps: 5
+  frames: 13
+  frames: 14
+  frames: 15
+}
+animations {
+  id: "blue_gutter"
+  fps: 5
+  frames: 4
+  frames: 5
+  frames: 6
+}
+animations {
+  id: "blue_left"
+  fps: 5
+  frames: 40
+  frames: 41
+  frames: 42
+}
+animations {
+  id: "blue_right"
+  fps: 5
+  frames: 49
+  frames: 50
+  frames: 51
+}
+animations {
+  id: "blue_up"
+  fps: 5
+  frames: 22
+  frames: 23
+  frames: 24
+}
+animations {
+  id: "green_down"
+  fps: 5
+  frames: 34
+  frames: 35
+  frames: 36
+}
+animations {
+  id: "green_flow"
+  fps: 5
+  frames: 16
+  frames: 17
+  frames: 18
+}
+animations {
+  id: "green_gutter"
+  fps: 5
+  frames: 7
+  frames: 8
+  frames: 9
+}
+animations {
+  id: "green_left"
+  fps: 5
+  frames: 43
+  frames: 44
+  frames: 45
+}
+animations {
+  id: "green_right"
+  fps: 5
+  frames: 52
+  frames: 53
+  frames: 54
+}
+animations {
+  id: "green_up"
+  fps: 5
+  frames: 25
+  frames: 26
+  frames: 27
+}
+animations {
+  id: "red_down"
+  fps: 5
+  frames: 28
+  frames: 29
+  frames: 30
+}
+animations {
+  id: "red_flow"
+  fps: 5
+  frames: 10
+  frames: 11
+  frames: 12
+}
+animations {
+  id: "red_gutter"
+  fps: 5
+  frames: 1
+  frames: 2
+  frames: 3
+}
+animations {
+  id: "red_left"
+  fps: 5
+  frames: 37
+  frames: 38
+  frames: 39
+}
+animations {
+  id: "red_right"
+  fps: 5
+  frames: 46
+  frames: 47
+  frames: 48
+}
+animations {
+  id: "red_up"
+  fps: 5
+  frames: 19
+  frames: 20
+  frames: 21
+}
+extrude_borders: 2

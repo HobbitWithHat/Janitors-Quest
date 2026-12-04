@@ -1,6 +1,14 @@
+local function attack(weapon)
+	
+end
+
 function init(self)
 	msg.post(".", "acquire_input_focus")
+
+	self.life = 6
+	
 	self.object = nil
+	self.weapon = nil
 
 	self.speed = 75
 
@@ -138,5 +146,8 @@ function on_input(self, action_id, action)
 		
 	elseif action_id == hash("interact") and action.pressed and self.object then
 		msg.post(self.object, "interact", { stuff = self.stuff })
+
+	elseif action_id == hash("attack") and action.pressed then
+		attack(self.weapon)
 	end
 end

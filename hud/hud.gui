@@ -7,14 +7,6 @@ fonts {
   name: "default"
   font: "/builtins/fonts/default.font"
 }
-textures {
-  name: "main"
-  texture: "/graphics/main.atlas"
-}
-textures {
-  name: "exhibits"
-  texture: "/graphics/exhibits.atlas"
-}
 nodes {
   position {
     x: 640.0
@@ -22,7 +14,6 @@ nodes {
     z: 0.2
   }
   type: TYPE_BOX
-  texture: "main/textframe"
   id: "textbox_background"
   layer: "l_text"
   inherit_alpha: true

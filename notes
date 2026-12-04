@@ -1,0 +1,15 @@
+Kampfsystem
+Tastendruck = Angriff
+Schaden und Bereich abhängig von Waffe (Vor Spieler, Linie, Fläche)
+Waffeneffekte (Rückstoß, Gift)
+Gegner kommen auf Spieler zu
+Waffen = Werkzeug(wurf), Besen(Schwert), 
+
+Dungeon
+Jeder Raum ein Bildschirm
+Treppe finden, um weiter zu kommen
+
+
+Ziel
+Alle Zahlen in Tabelle
+Nach Spielende Spreadsheet ausgeben (Time to koll
